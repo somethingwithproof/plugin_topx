@@ -44,7 +44,7 @@ topx/                        # Repository root; installs to <cacti>/plugins/topx
 │   ├── cards.css, card-widgets.css   # Shared Card API styles (vendored copies)
 │   └── topx.css, topx_dashboard.css  # Plugin styles (theme-neutral)
 ├── locales/                 # gettext: build_gettext.sh, po/cacti.pot, po/*.po, LC_MESSAGES/*.mo
-├── tests/                   # Pest suite: bootstrap-unit.php (stubs), Unit/, bin/ CI tooling
+├── tests/                   # Pest suite: bootstrap-unit.php (stubs), unit/, bin/ CI tooling
 ├── manifest.json            # Shipped-file manifest + tombstones for upgrade pruning
 ├── INFO, README.md, CHANGELOG.md, HOW_TO_ADD_YOUR_DATA.md
 └── phpunit.xml
@@ -147,7 +147,7 @@ same change. Do not leave local artifacts such as `.phpunit.cache/` or `coverage
 
 ## Testing and coverage
 
-- Tests are Pest (`tests/Unit/*Test.php`) and run standalone against the stubs in
+- Tests are Pest (`tests/unit/*_test.php`) and run standalone against the stubs in
   `tests/bootstrap-unit.php` (`db_*`, request, config, realm and HTML helpers backed by
   `$GLOBALS['__test_*']`). Extend those stubs rather than declaring Cacti functions in test files.
 - `phpunit.xml` is strict (`beStrictAboutOutputDuringTests`, `failOnRisky`, `failOnWarning`):
